@@ -1,0 +1,16 @@
+# Pinned versions used to run the notebook and the Streamlit app (Python >= 3.12).
+# Exact transitive versions are locked in uv.lock; a Dockerfile is provided for full containerisation.
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.2.0
+streamlit==1.68.0
+joblib==1.6.0
+pyarrow==26.0.1
+# notebook execution
+jupyterlab
+nbconvert==7.17.2
+ipykernel==7.4.0
