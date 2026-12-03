@@ -10,7 +10,8 @@ End-to-end machine-learning project for **6COSC017C-n Machine Learning and Data 
   DOI [10.48529/bk9n-8r43](https://doi.org/10.48529/bk9n-8r43)
 * **Task:** supervised binary classification, imbalanced target (6.2 % positive) — 99,641 respondents in 98 economies
 * **Models:** Logistic Regression, Random Forest, Histogram Gradient Boosting (tuned with `RandomizedSearchCV`)
-* **Live app:** `<add your Streamlit Cloud link here>`
+* **Live app:** <https://findex-vulnerability.streamlit.app>
+* **Repository:** <https://github.com/baltabaevmaman-lang/findex-financial-resilience>
 
 ## Results (held-out test set, 19,929 respondents)
 
