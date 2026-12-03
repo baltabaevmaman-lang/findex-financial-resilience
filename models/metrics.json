@@ -1,0 +1,108 @@
+{
+  "results": {
+    "Logistic Regression": {
+      "TPR (Recall)": 0.4159,
+      "TNR (Specificity)": 0.884,
+      "Precision": 0.1926,
+      "F1": 0.2632,
+      "ROC-AUC": 0.7808,
+      "PR-AUC": 0.1827,
+      "Balanced acc.": 0.65,
+      "Accuracy": 0.8548,
+      "Threshold": 0.6862
+    },
+    "Random Forest": {
+      "TPR (Recall)": 0.3564,
+      "TNR (Specificity)": 0.9182,
+      "Precision": 0.2248,
+      "F1": 0.2757,
+      "ROC-AUC": 0.7909,
+      "PR-AUC": 0.2073,
+      "Balanced acc.": 0.6373,
+      "Accuracy": 0.8832,
+      "Threshold": 0.6424
+    },
+    "Gradient Boosting": {
+      "TPR (Recall)": 0.3934,
+      "TNR (Specificity)": 0.9061,
+      "Precision": 0.218,
+      "F1": 0.2806,
+      "ROC-AUC": 0.7927,
+      "PR-AUC": 0.2054,
+      "Balanced acc.": 0.6498,
+      "Accuracy": 0.8742,
+      "Threshold": 0.6986
+    },
+    "Baseline (Dummy)": {
+      "TPR (Recall)": 0.0,
+      "TNR (Specificity)": 1.0,
+      "Precision": 0.0,
+      "F1": 0.0,
+      "ROC-AUC": 0.5,
+      "PR-AUC": 0.0624,
+      "Balanced acc.": 0.5,
+      "Accuracy": 0.9376,
+      "Threshold": 0.5
+    }
+  },
+  "search": [
+    {
+      "model": "Logistic Regression",
+      "best CV PR-AUC": "0.1823",
+      "best params": "{'l1_ratio': 0.0, 'C': 0.01}",
+      "search time (s)": "37.8"
+    },
+    {
+      "model": "Random Forest",
+      "best CV PR-AUC": "0.1915",
+      "best params": "{'n_estimators': 250, 'min_samples_leaf': 20, 'max_features': 'sqrt', 'max_depth': 16}",
+      "search time (s)": "73.5"
+    },
+    {
+      "model": "Gradient Boosting",
+      "best CV PR-AUC": "0.1996",
+      "best params": "{'min_samples_leaf': 100, 'max_iter': 400, 'max_depth': 3, 'learning_rate': 0.05, 'l2_regularization': 1.0}",
+      "search time (s)": "38.2"
+    }
+  ],
+  "thresholds": {
+    "Logistic Regression": 0.6861955190659821,
+    "Random Forest": 0.642363091297133,
+    "Gradient Boosting": 0.6986430330450847
+  },
+  "best_model": "Random Forest",
+  "n_train": 59784,
+  "n_val": 19928,
+  "n_test": 19929,
+  "positive_rate": 0.06235385032265835,
+  "permutation_importance": {
+    "age": 0.03217,
+    "saved": 0.02939,
+    "inc_q": 0.01965,
+    "internet_use": 0.01763,
+    "in_workforce": 0.01742,
+    "region": 0.0107,
+    "sent_dom_remit": 0.01052,
+    "educ": 0.009,
+    "digital_score": 0.00571,
+    "account_mob": 0.0047,
+    "merchant_dig_pay": 0.00414,
+    "fin_activity": 0.00387,
+    "recv_agri": 0.00384,
+    "recv_transfers": 0.00326,
+    "paid_utilities": 0.00207,
+    "recv_wages": 0.00201,
+    "any_dig_payment": 0.00195,
+    "borrowed": 0.0018,
+    "recv_dom_remit": 0.00168,
+    "recv_intl_remit": 0.00159,
+    "rural": 0.00144,
+    "debit_card": 0.00114,
+    "n_income_sources": 0.00103,
+    "account_fin": 0.001,
+    "young": 0.00062,
+    "female": 0.00027,
+    "recv_pensions": 1e-05,
+    "mobile_phone": -0.00263
+  }
+}
