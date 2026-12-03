@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw World Bank microdata are NOT redistributed in the repository (Microdata Library terms of use).
+# Download them yourself (see README) into data/raw/. The app runs from data/processed/.
+data/raw/*
+!data/raw/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Final model (12 MB) is not committed: the app rebuilds it identically from metrics.json on first start.
+# Run the notebook to regenerate it locally.
+models/final_model.joblib
