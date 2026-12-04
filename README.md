@@ -99,7 +99,7 @@ model exactly (max. difference in predicted probabilities 2e-16).
 ## Data citation and terms
 Development Research Group, Finance and Private Sector Development Unit, World Bank (2025) *The Global Findex
 Database 2025 (FINDEX 2025)*, Ref. WLD_2024_FINDEX_v02_M. Dataset downloaded from the World Bank Microdata Library,
-<https://microdata.worldbank.org/catalog/7860>, December 2026. Data collected by Gallup, Inc. as part of the Gallup World Poll.
+<https://microdata.worldbank.org/catalog/7860>, 30 November 2026. Data collected by Gallup, Inc. as part of the Gallup World Poll.
 Use follows the World Bank Microdata Library terms of use; no attempt is made to identify respondents.
 
 ## Licence
